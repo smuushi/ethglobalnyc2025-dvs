@@ -1,0 +1,29 @@
+{
+  "name": "@game-store/contract-hooks",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./types": "./src/types.ts",
+    "./hooks": "./src/hooks.ts",
+    "./abis": "./src/abis.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "generate": "node scripts/generate-hooks.js"
+  },
+  "dependencies": {
+    "viem": "^2.0.0",
+    "wagmi": "^2.0.0"
+  },
+  "peerDependencies": {
+    "@tanstack/react-query": "^5.0.0",
+    "react": "^18.0.0"
+  },
+  "devDependencies": {
+    "@game-store/tsconfig": "workspace:*",
+    "typescript": "^5.0.0"
+  }
+}

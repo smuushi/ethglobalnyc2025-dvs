@@ -1,0 +1,27 @@
+{
+  "name": "@game-store/contracts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:flow-testnet": "hardhat run scripts/deploy.ts --network flowTestnet",
+    "deploy:flow-mainnet": "hardhat run scripts/deploy.ts --network flowMainnet",
+    "typecheck": "tsc --noEmit",
+    "clean": "hardhat clean",
+    "verify": "hardhat verify"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.1"
+  },
+  "devDependencies": {
+    "@game-store/tsconfig": "workspace:*",
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@typechain/hardhat": "^9.1.0",
+    "@types/node": "^20.0.0",
+    "hardhat": "^2.19.0",
+    "typechain": "^8.3.2",
+    "typescript": "^5.0.0"
+  }
+}

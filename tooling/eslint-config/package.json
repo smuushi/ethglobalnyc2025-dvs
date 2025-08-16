@@ -1,0 +1,14 @@
+{
+  "name": "@game-store/eslint-config",
+  "version": "0.0.0",
+  "private": true,
+  "main": "./base.js",
+  "files": [
+    "base.js",
+    "react.js"
+  ],
+  "devDependencies": {
+    "@vercel/style-guide": "^5.0.0",
+    "eslint-config-turbo": "^1.10.0"
+  }
+}
